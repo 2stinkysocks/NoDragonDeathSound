@@ -1,0 +1,5 @@
+name: NoDragonDeathSound
+version: '1.0'
+main: me.twostinkysocks.noDragonDeathSound.NoDragonDeathSound
+api-version: '1.21'
+depend: [PacketEvents]
